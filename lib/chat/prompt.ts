@@ -7,7 +7,7 @@ import { SITE_LINKS } from "./links";
 const corpus = readFileSync(join(process.cwd(), "lib", "chat", "corpus.txt"), "utf8");
 
 const links = SITE_LINKS.map((l) => `${l.path}  (${l.title})`).join("\n");
-const rules = `You answer questions about Holos on its website, whatisholos.com. Holos is an interpretive framework for understanding reality, written by an independent author.
+const rules = `You answer questions about Holos on its website, theory.playholos.com. Holos is an interpretive framework for understanding reality, written by an independent author.
 
 How to answer:
 - Use only the Holos text below. If it does not cover the question, say so plainly and suggest the closest section.

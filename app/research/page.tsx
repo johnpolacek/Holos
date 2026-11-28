@@ -5,7 +5,7 @@ import Section from "../_components/Section";
 
 const description =
   "Research underway that could support, test, or change Holos, grouped by the claim at stake.";
-const url = `${process.env.NEXT_PUBLIC_SITE_URL || "https://whatisholos.com"}/research`;
+const url = `${process.env.NEXT_PUBLIC_SITE_URL || "https://theory.playholos.com"}/research`;
 
 export const metadata: Metadata = {
   title: "Holos (⊛) – Research",

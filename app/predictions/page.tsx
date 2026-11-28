@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "What Holos predicts and how it could fail: its core commitments, the patterns it expects in neuroscience and quantum experiments, a standing falsifiable bet, and long-range speculation.",
   alternates: {
-    canonical: `${process.env.NEXT_PUBLIC_SITE_URL || "https://whatisholos.com"}/predictions`,
+    canonical: `${process.env.NEXT_PUBLIC_SITE_URL || "https://theory.playholos.com"}/predictions`,
   },
   openGraph: {
     title: "Predictions",
     description:
       "What Holos predicts and how it could fail: its core commitments, the patterns it expects in neuroscience and quantum experiments, a standing falsifiable bet, and long-range speculation.",
-    url: `${process.env.NEXT_PUBLIC_SITE_URL || "https://whatisholos.com"}/predictions`,
+    url: `${process.env.NEXT_PUBLIC_SITE_URL || "https://theory.playholos.com"}/predictions`,
     siteName: "Holos: A Framework for Understanding Reality",
     type: "website",
   },
