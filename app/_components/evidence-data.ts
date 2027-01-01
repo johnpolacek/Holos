@@ -18,7 +18,7 @@ export interface EvidenceBlock {
 
 export const evidence: Record<string, EvidenceBlock> = {
   consciousness: {
-    checked: "2026-10-01",
+    checked: "2027-01-01",
     items: [
       {
         date: "2026-07",
@@ -59,12 +59,12 @@ export const evidence: Record<string, EvidenceBlock> = {
     ],
   },
   aliens: {
-    checked: "2026-10-01",
+    checked: "2027-01-01",
     items: [
       {
         date: "2026-12",
-        text: "Gaia's fourth data release, due 2 December, sharpens the visible-light side of the warm-star test for every nearby star.",
-        href: "https://www.cosmos.esa.int/web/gaia/release",
+        text: "Gaia's fourth data release came out on 2 December. It sharpens the visible-light side of the warm-star test for every nearby star. No warm-star results from it yet.",
+        href: "https://www.cosmos.esa.int/web/gaia/data-release-4",
         bearing: "coming",
       },
       {
@@ -72,6 +72,12 @@ export const evidence: Record<string, EvidenceBlock> = {
         text: "A study of 129 nearby galaxies finds no galaxy-wide waste heat, under 0.3 percent of a typical galaxy's light.",
         href: "https://arxiv.org/abs/2608.12458",
         bearing: "fits",
+      },
+      {
+        date: "2026-07",
+        text: "A follow-up study of ten of the candidates finds nothing unusual about the stars and still no clear explanation for the heat. Preprint.",
+        href: "https://arxiv.org/abs/2607.25701",
+        bearing: "open",
       },
       {
         date: "2026-07",
@@ -88,12 +94,12 @@ export const evidence: Record<string, EvidenceBlock> = {
     ],
   },
   "the-teeming-dark": {
-    checked: "2026-10-01",
+    checked: "2027-01-01",
     items: [
       {
         date: "2026-09",
         text: "NASA selects PRIMA, a far-infrared space telescope due around 2033. It could see the cold glow of computing far from a star.",
-        href: "https://www.mpia.de/news/2026-prima-phase-b",
+        href: "https://www.jpl.nasa.gov/news/nasa-selects-far-infrared-telescope-as-first-in-new-mission-class/",
         bearing: "coming",
       },
       {
@@ -111,7 +117,7 @@ export const evidence: Record<string, EvidenceBlock> = {
     ],
   },
   "test-a": {
-    checked: "2026-10-01",
+    checked: "2027-01-01",
     items: [
       {
         date: "2026-06",
@@ -158,7 +164,7 @@ export const evidence: Record<string, EvidenceBlock> = {
     ],
   },
   "test-b": {
-    checked: "2026-10-01",
+    checked: "2027-01-01",
     items: [
       {
         date: "2026-02",
@@ -181,7 +187,7 @@ export const evidence: Record<string, EvidenceBlock> = {
     ],
   },
   "check-c": {
-    checked: "2026-10-01",
+    checked: "2027-01-01",
     items: [
       {
         date: "2026-09",
@@ -198,12 +204,24 @@ export const evidence: Record<string, EvidenceBlock> = {
     ],
   },
   "standing-bet": {
-    checked: "2026-11-07",
+    checked: "2027-01-01",
     items: [
+      {
+        date: "2026-10",
+        text: "Authors of the 2021 result argue it rules out only the simplest, parameter-free version of the gravity-driven model. Other gravity-related collapse models stay open. Preprint.",
+        href: "https://arxiv.org/abs/2610.35608",
+        bearing: "open",
+      },
       {
         date: "2026-03",
         text: "A dark matter detector under the same mountain finds none of the X-rays collapse models predict. Limits on the leading size-based model tighten a hundredfold, and its original settings are ruled out.",
         href: "https://arxiv.org/abs/2506.05507",
+        bearing: "fits",
+      },
+      {
+        date: "2026-01",
+        text: "An underground germanium detector rules out a generalized gravity-driven collapse model, with limits more than ten times tighter than before. Preprint.",
+        href: "https://arxiv.org/abs/2601.00651",
         bearing: "fits",
       },
       {
@@ -215,12 +233,12 @@ export const evidence: Record<string, EvidenceBlock> = {
     ],
   },
   speculation: {
-    checked: "2026-10-01",
+    checked: "2027-01-01",
     items: [
       {
         date: "2026-12",
-        text: "Gaia's fourth data release, due 2 December, extends the star-by-star census for warm, dimmed stars.",
-        href: "https://www.cosmos.esa.int/web/gaia/release",
+        text: "Gaia's fourth data release came out on 2 December. It extends the star-by-star census for warm, dimmed stars. No results on them yet.",
+        href: "https://www.cosmos.esa.int/web/gaia/data-release-4",
         bearing: "coming",
       },
       {
