@@ -993,3 +993,4 @@ Keep entries concise and grounded in inspected repo evidence.
 - `/revisions` redirects to `/research`. The Revisions component is gone; its history stays in git. Nav, sidebar, sitemap, PDF, lab redesign nav, and the Logic closing line now point to Research.
 - The chat corpus now includes Research.
 - Evidence boxes: softened the bedside-EEG preprint (tracks PCI only in a subset of patients) and the 2025 LLM integration study (a GPT-2 ablation proxy, not true Φ).
+- Evidence So Far refresh 2027-01-01: 3 new entries (aliens, standing-bet). Gaia DR4 items updated from coming to released in aliens and speculation. PRIMA link moved to NASA.
